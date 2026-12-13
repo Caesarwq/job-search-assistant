@@ -1,0 +1,8 @@
+# your personal data: CV, postings, tracker, caches
+data/
+# your Gmail address and App Password
+.env
+# old files moved aside during clean-up
+_old/
+__pycache__/
+*.tmp

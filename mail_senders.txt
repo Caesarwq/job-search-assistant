@@ -1,0 +1,11 @@
+# Senders whose emails mail_jobs.py treats as job alerts.
+# One per line: a full address or a domain. Uses Gmail's search, so
+# "kariyer.net" matches any address at kariyer.net.
+jobalerts-noreply@linkedin.com
+jobs-noreply@linkedin.com
+kariyer.net
+indeed.com
+glassdoor.com
+youthall.com
+secretcv.com
+yenibiris.com
